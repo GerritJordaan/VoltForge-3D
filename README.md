@@ -1,7 +1,5 @@
 # VoltForge 3D – Desktop App
 
-Same calculator as your HTML file, now a real installable app that works fully offline.
-
 ## Easiest: run it right now (any OS)
 1. Install Node.js (https://nodejs.org, the LTS version).
 2. Open a terminal in this folder and run:
