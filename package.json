@@ -1,0 +1,28 @@
+{
+  "name": "voltforge-3d",
+  "productName": "VoltForge 3D",
+  "version": "3.0.0",
+  "description": "True 3D print cost & electricity calculator",
+  "main": "main.js",
+  "author": "VoltForge 3D",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.voltforge.printcost",
+    "productName": "VoltForge 3D",
+    "files": ["main.js", "app/**/*"],
+    "directories": { "buildResources": "build", "output": "dist" },
+    "win": { "target": ["nsis", "portable"], "icon": "build/icon.png" },
+    "mac": { "target": ["dmg"], "category": "public.app-category.utilities", "icon": "build/icon.png" },
+    "linux": { "target": ["AppImage", "deb"], "category": "Utility", "icon": "build/icon.png" }
+  }
+}
